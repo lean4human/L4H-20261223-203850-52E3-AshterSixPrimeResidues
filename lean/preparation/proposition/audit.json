@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The excluded prime the first prime equal to three would have remainder zero despite twice the first prime plus one equals seven prime.",
+      "clause": "first",
+      "conclusion": "If the first prime is congruent to one modulo three then twice the first prime plus one is congruent to zero and exceeds three, so p must have remainder two.",
+      "definitions": "the first remainder modulo three is the remainder in {0,1,2}; primality of p and twice the first prime plus one is as in line six.",
+      "dependencies": "Nat.Prime and modulo on naturals are supplied by the assigned Mathlib module.",
+      "hypotheses": "the first prime exceeding three excludes divisibility of p by three; the first extra test value exceeds three excludes remainder one for p.",
+      "nonvacuity": "The first prime five is allowed since both five and eleven are prime, and five has remainder two modulo three.",
+      "quantifiers": "Every natural prime p above three satisfying the extra prime test is included.",
+      "scope_and_credit": "Ashter line six makes the statement; the pinned A005384 line ten credits Daniel Forgues for the corresponding modulo-six restriction.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "second prime three is excluded although four times three plus one equals thirteen is prime, so the strict cutoff is necessary.",
+      "clause": "second",
+      "conclusion": "Since four has remainder one modulo three, remainder two would make four times the second prime plus one divisible by three, leaving remainder one.",
+      "definitions": "The predicate is Nat.Prime four times the second prime plus one, with remainder the second remainder modulo three in {0,1,2}.",
+      "dependencies": "Nat.Prime and ordinary modulo-three arithmetic express the independent second restriction.",
+      "hypotheses": "the second prime exceeding three excludes remainder zero; the second extra test value exceeds three excludes q having remainder two.",
+      "nonvacuity": "second prime seven qualifies with four times seven plus one equals twenty-nine and has remainder one modulo three.",
+      "quantifiers": "Every natural prime q above three satisfying the second extra test is included.",
+      "scope_and_credit": "Ashter line six and Enrique Pérez Herrero on pinned A023212 lines six and seven give the corresponding restriction.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Allowing either coordinate the first prime equal to three or second prime three can spoil the conclusion, which explains the two strict inequalities.",
+      "clause": "both",
+      "conclusion": "The combined sum has remainder zero modulo three and both primes are odd, so it is divisible by six.",
+      "definitions": "The variables denote primes in the two distinct classes established by the preceding conclusions.",
+      "dependencies": "Natural addition, primality, the parity of primes above two, and divisibility of a sum are the needed facts.",
+      "hypotheses": "Both being prime and exceeding three is explicit; each extra prime test is also required.",
+      "nonvacuity": "the first prime equal to five and second prime seven satisfy the four prime tests and sum to twelve.",
+      "quantifiers": "The last conjunct quantifies over p and q independently with the two strict lower bounds.",
+      "scope_and_credit": "Line six uses both restrictions to justify considering multiples of six, and the combined domain matches.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "For the first prime equal to three,second prime seven the sum ten shows why the specified strict lower bounds matter.",
+      "clause": "multiple",
+      "conclusion": "The sum is divisible both by two and by three, hence by six because two and three are coprime.",
+      "definitions": "The symbol the sum is divisible by six states actual natural divisibility by six, not a congruence with unrestricted moduli.",
+      "dependencies": "Nat.Prime.Defs supplies primality; natural divisibility and modular arithmetic are the standard supporting notions.",
+      "hypotheses": "The first two tests force opposite nonzero residues mod three and oddness of both primes.",
+      "nonvacuity": "For first prime five and second prime seven the checked sum twelve is divisible by six.",
+      "quantifiers": "The implication applies to every pair satisfying the two prime and greater-than-three hypotheses.",
+      "scope_and_credit": "The final phrase of line six states precisely this sum conclusion with both primes exceeding three.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "3c8650b927b2d7a059587fbd140d3ef5b46743837a87707d5e60d761a0af2898",
+  "repository": "lean4human/L4H-20261223-203850-52E3-AshterSixPrimeResidues",
+  "reviewer_operation": "site-review-LD5qUkOA9gdUv5ZTm_J32Gt5_GI4uRyfjZIUaoQ_DnI",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Line six contains three separate assertions. Primality above three eliminates remainder zero and the additional tests eliminate one residue each, giving the stated two restrictions. Oddness then combines with divisibility by three to give divisibility by six; both strict bounds and both tests are included.",
+  "source_digest": "00175343b486bf54f7ff0444841a912ef3b8da355fa75fddc0cc4318525d9f84",
+  "target_id": "proposition"
+}
