@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "e8b7bad4d31bffa527cf854932a8b9bd3e6e9116654614951fff90fd207df7a5",
-      "source": {
-        "revision": "e2b19c3171e5d6380cd310407a58203961fa63b5",
-        "path": "README.md",
-        "sha256": "00175343b486bf54f7ff0444841a912ef3b8da355fa75fddc0cc4318525d9f84",
-        "authors": [
-          "Ali Ashter"
-        ],
-        "locator": "Ali Ashter, OEIS A397526, revision twenty, lines five and six, restrictions modulo three and their consequence for the sum.",
-        "prior_credit": "Ali Ashter states these restrictions together in A397526. Earlier comments by Daniel Forgues in A005384 in 2009 and Enrique Pérez Herrero in A023212 in 2011 give the individual residue classes modulo six."
-      },
       "reading": {
         "en": {
           "statement": "For every prime $p>3$ such that $2p+1$ is prime we have $p\\equiv 2\\pmod 3$. For every prime $q>3$ such that $4q+1$ is prime we have $q\\equiv 1\\pmod 3$. For any such $p$ and $q$ we have $6\\mid p+q$.",
@@ -35,7 +23,43 @@
           "title": "Ashter 表示问题中两个素数加数的同余性质",
           "value": "两个加数各自的限制解释了猜想为何选取六的倍数。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The two bounds are strict. Three passes both prime tests but has residue zero. The statement concerns arbitrary eligible primes before their sum is chosen.",
+        "correspondence": {
+          "conclusion": "Two separate congruences and divisibility of the sum by six when both sets of hypotheses hold.",
+          "correspondence": "The first two clauses use separate variables and reduce modulo three. The last clause quantifies both primes and asserts divisibility by six, without assuming a representation. The two bounds are strict. Three passes both prime tests but has residue zero. The statement concerns arbitrary eligible primes before their sum is chosen.",
+          "definitions": "The first two conclusions apply separately. Only the last one requires both primes and both tests. The sum is unrestricted in the hypotheses.",
+          "hypotheses": "The respective prime exceeds three and passes its own extra prime test.",
+          "reviewer": "site-review-LD5qUkOA9gdUv5ZTm_J32Gt5_GI4uRyfjZIUaoQ_DnI",
+          "scope": "The two bounds are strict. Three passes both prime tests but has residue zero. The statement concerns arbitrary eligible primes before their sum is chosen.",
+          "source_statement": "For every prime $p>3$ such that $2p+1$ is prime we have $p\\equiv 2\\pmod 3$. For every prime $q>3$ such that $4q+1$ is prime we have $q\\equiv 1\\pmod 3$. For any such $p$ and $q$ we have $6\\mid p+q$."
+        },
+        "dependencies": "Natural primes, divisibility, congruences and the two extra primality tests.",
+        "domains": "The first two conclusions apply separately. Only the last one requires both primes and both tests. The sum is unrestricted in the hypotheses.",
+        "evidence": {
+          "audit_sha256": "762770c61a02fd96b2097d2a988d560c9aff824d24b10cd9ba655b2bd1274f4a",
+          "owner_pull_request": 1,
+          "proposal_sha256": "3c8650b927b2d7a059587fbd140d3ef5b46743837a87707d5e60d761a0af2898"
+        },
+        "nonvacuity": "Eleven and seven give extra primes twenty three and twenty nine and sum to eighteen.",
+        "preparer": "site-publication-e2b19c3171e5d6380cd310407a58203961fa63b5",
+        "reviewer": "site-review-LD5qUkOA9gdUv5ZTm_J32Gt5_GI4uRyfjZIUaoQ_DnI",
+        "source_sha256": "00175343b486bf54f7ff0444841a912ef3b8da355fa75fddc0cc4318525d9f84",
+        "target_digest": "e8b7bad4d31bffa527cf854932a8b9bd3e6e9116654614951fff90fd207df7a5"
+      },
+      "source": {
+        "authors": [
+          "Ali Ashter"
+        ],
+        "locator": "Ali Ashter, OEIS A397526, revision twenty, lines five and six, restrictions modulo three and their consequence for the sum.",
+        "path": "README.md",
+        "prior_credit": "Ali Ashter states these restrictions together in A397526. Earlier comments by Daniel Forgues in A005384 in 2009 and Enrique Pérez Herrero in A023212 in 2011 give the individual residue classes modulo six.",
+        "revision": "e2b19c3171e5d6380cd310407a58203961fa63b5",
+        "sha256": "00175343b486bf54f7ff0444841a912ef3b8da355fa75fddc0cc4318525d9f84"
+      },
+      "state": "ready",
+      "target_digest": "e8b7bad4d31bffa527cf854932a8b9bd3e6e9116654614951fff90fd207df7a5"
     }
   }
 }
