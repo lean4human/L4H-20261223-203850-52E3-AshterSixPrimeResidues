@@ -1,0 +1,93 @@
+{
+  "clauses": [
+    {
+      "excerpt": "For p > 3, 2*p+1 prime forces p == 2 (mod 3)",
+      "id": "first",
+      "lean_fragment": "p.Prime → 3 < p → (2 * p + 1).Prime → p % 3 = 2",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "for q > 3, 4*q+1 prime forces q == 1 (mod 3)",
+      "id": "second",
+      "lean_fragment": "q.Prime → 3 < q → (4 * q + 1).Prime → q % 3 = 1",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "whenever p, q > 3",
+      "id": "both",
+      "lean_fragment": "p.Prime → q.Prime → 3 < p → 3 < q",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "p + q is a multiple of 6",
+      "id": "multiple",
+      "lean_fragment": "(2 * p + 1).Prime → (4 * q + 1).Prime → 6 ∣ p + q",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-e2b19c3171e5d6380cd310407a58203961fa63b5",
+  "reading": {
+    "en": {
+      "contribution": "The two individual restrictions explain the choice of sums in the conjecture.",
+      "credit": "Ali Ashter states these restrictions together in A397526. Earlier comments by Daniel Forgues in A005384 in 2009 and Enrique Pérez Herrero in A023212 in 2011 give the individual residue classes modulo six.",
+      "motivation": "Why focus on multiples of six when asking which sums occur?",
+      "statement": "For every prime $p>3$ such that $2p+1$ is prime we have $p\\equiv 2\\pmod 3$. For every prime $q>3$ such that $4q+1$ is prime we have $q\\equiv 1\\pmod 3$. For any such $p$ and $q$ we have $6\\mid p+q$.",
+      "title": "Congruences for the two prime summands in Ashter’s representation problem"
+    },
+    "zh": {
+      "contribution": "两个加数各自的限制解释了猜想为何选取六的倍数。",
+      "credit": "Ali Ashter 在 A397526 中合并陈述这些限制。Daniel Forgues 于 2009 年在 A005384、Enrique Pérez Herrero 于 2011 年在 A023212 分别给出了相应的模六剩余类。",
+      "motivation": "研究这些加数能得到哪些和时，为什么关注六的倍数？",
+      "statement": "任取素数 $p>3$，若 $2p+1$ 是素数，则 $p\\equiv2\\pmod 3$。任取素数 $q>3$，若 $4q+1$ 是素数，则 $q\\equiv1\\pmod 3$。任意这样的 $p$ 和 $q$ 都满足 $6\\mid p+q$。",
+      "title": "Ashter 表示问题中两个素数加数的同余性质"
+    }
+  },
+  "repository": "lean4human/L4H-20261223-203850-52E3-AshterSixPrimeResidues",
+  "review_scope": {
+    "boundary_cases": "The two bounds are strict. Three passes both prime tests but has residue zero. The statement concerns arbitrary eligible primes before their sum is chosen.",
+    "correspondence": {
+      "conclusion": "Two separate congruences and divisibility of the sum by six when both sets of hypotheses hold.",
+      "correspondence": "The first two clauses use separate variables and reduce modulo three. The last clause quantifies both primes and asserts divisibility by six, without assuming a representation. The two bounds are strict. Three passes both prime tests but has residue zero. The statement concerns arbitrary eligible primes before their sum is chosen.",
+      "definitions": "The first two conclusions apply separately. Only the last one requires both primes and both tests. The sum is unrestricted in the hypotheses.",
+      "hypotheses": "The respective prime exceeds three and passes its own extra prime test.",
+      "reviewer": "site-review-LD5qUkOA9gdUv5ZTm_J32Gt5_GI4uRyfjZIUaoQ_DnI",
+      "scope": "The two bounds are strict. Three passes both prime tests but has residue zero. The statement concerns arbitrary eligible primes before their sum is chosen.",
+      "source_statement": "For every prime $p>3$ such that $2p+1$ is prime we have $p\\equiv 2\\pmod 3$. For every prime $q>3$ such that $4q+1$ is prime we have $q\\equiv 1\\pmod 3$. For any such $p$ and $q$ we have $6\\mid p+q$."
+    },
+    "dependencies": "Natural primes, divisibility, congruences and the two extra primality tests.",
+    "domains": "The first two conclusions apply separately. Only the last one requires both primes and both tests. The sum is unrestricted in the hypotheses.",
+    "nonvacuity": "Eleven and seven give extra primes twenty three and twenty nine and sum to eighteen.",
+    "preparer": "site-publication-e2b19c3171e5d6380cd310407a58203961fa63b5",
+    "reviewer": "site-review-LD5qUkOA9gdUv5ZTm_J32Gt5_GI4uRyfjZIUaoQ_DnI",
+    "source_sha256": "00175343b486bf54f7ff0444841a912ef3b8da355fa75fddc0cc4318525d9f84",
+    "target_digest": "e8b7bad4d31bffa527cf854932a8b9bd3e6e9116654614951fff90fd207df7a5"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Ali Ashter"
+    ],
+    "locator": "Ali Ashter, OEIS A397526, revision twenty, lines five and six, restrictions modulo three and their consequence for the sum.",
+    "path": "README.md",
+    "prior_credit": "Ali Ashter states these restrictions together in A397526. Earlier comments by Daniel Forgues in A005384 in 2009 and Enrique Pérez Herrero in A023212 in 2011 give the individual residue classes modulo six.",
+    "revision": "e2b19c3171e5d6380cd310407a58203961fa63b5",
+    "sha256": "00175343b486bf54f7ff0444841a912ef3b8da355fa75fddc0cc4318525d9f84"
+  },
+  "source_digest": "00175343b486bf54f7ff0444841a912ef3b8da355fa75fddc0cc4318525d9f84",
+  "sources": {
+    "README.md": {
+      "sha256": "00175343b486bf54f7ff0444841a912ef3b8da355fa75fddc0cc4318525d9f84"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Data.Nat.Prime.Defs\n\ndef wishpool_target_prop : Prop :=\n  (∀ p : ℕ, p.Prime → 3 < p → (2 * p + 1).Prime → p % 3 = 2) ∧\n  (∀ q : ℕ, q.Prime → 3 < q → (4 * q + 1).Prime → q % 3 = 1) ∧\n  (∀ p q : ℕ, p.Prime → q.Prime → 3 < p → 3 < q →\n    (2 * p + 1).Prime → (4 * q + 1).Prime → 6 ∣ p + q)\n",
+    "state": "preparing",
+    "target_digest": "e8b7bad4d31bffa527cf854932a8b9bd3e6e9116654614951fff90fd207df7a5"
+  },
+  "target_id": "proposition"
+}
