@@ -9,5 +9,33 @@
   "harness_revision": "c3cc674c329f4bbd68aeccbe70e4f853dbaeba06",
   "repository": "lean4human/L4H-20261223-203850-52E3-AshterSixPrimeResidues",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "e8b7bad4d31bffa527cf854932a8b9bd3e6e9116654614951fff90fd207df7a5",
+      "source": {
+        "revision": "e2b19c3171e5d6380cd310407a58203961fa63b5",
+        "path": "README.md",
+        "sha256": "00175343b486bf54f7ff0444841a912ef3b8da355fa75fddc0cc4318525d9f84",
+        "authors": [
+          "Ali Ashter"
+        ],
+        "locator": "Ali Ashter, OEIS A397526, revision twenty, lines five and six, restrictions modulo three and their consequence for the sum.",
+        "prior_credit": "Ali Ashter states these restrictions together in A397526. Earlier comments by Daniel Forgues in A005384 in 2009 and Enrique Pérez Herrero in A023212 in 2011 give the individual residue classes modulo six."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every prime $p>3$ such that $2p+1$ is prime we have $p\\equiv 2\\pmod 3$. For every prime $q>3$ such that $4q+1$ is prime we have $q\\equiv 1\\pmod 3$. For any such $p$ and $q$ we have $6\\mid p+q$.",
+          "title": "Congruences for the two prime summands in Ashter’s representation problem",
+          "value": "The two individual restrictions explain the choice of sums in the conjecture."
+        },
+        "zh": {
+          "statement": "任取素数 $p>3$，若 $2p+1$ 是素数，则 $p\\equiv2\\pmod 3$。任取素数 $q>3$，若 $4q+1$ 是素数，则 $q\\equiv1\\pmod 3$。任意这样的 $p$ 和 $q$ 都满足 $6\\mid p+q$。",
+          "title": "Ashter 表示问题中两个素数加数的同余性质",
+          "value": "两个加数各自的限制解释了猜想为何选取六的倍数。"
+        }
+      }
+    }
+  }
 }
